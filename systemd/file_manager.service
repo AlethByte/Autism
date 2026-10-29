@@ -1,0 +1,14 @@
+[Unit]
+Description=Behavior monitor - file manager UI
+After=multi-user.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/pi/autism-behavior-monitor
+ExecStart=/usr/bin/python3 /home/pi/autism-behavior-monitor/file_manager/app.py
+Restart=on-failure
+RestartSec=5
+User=pi
+
+[Install]
+WantedBy=multi-user.target
