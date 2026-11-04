@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # One-shot provisioning for the Behavior Monitor project.
-# Safe to re-run any time - every step checks before acting.
+# Safe to re-run any time.
 #
 #   chmod +x setup_pi.sh
 #   ./setup_pi.sh                     # installs deps + venv, DB ready
