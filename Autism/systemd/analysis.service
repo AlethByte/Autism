@@ -1,0 +1,16 @@
+[Unit]
+Description=Behavior monitor - motion analysis worker
+After=capture.service
+Wants=capture.service
+
+[Service]
+Type=simple
+WorkingDirectory=/home/pi/autism-behavior-monitor
+ExecStart=/usr/bin/python3 /home/pi/autism-behavior-monitor/analysis/worker.py
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+User=pi
+
+[Install]
+WantedBy=multi-user.target

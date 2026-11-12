@@ -1,0 +1,5 @@
+# Where get_models.sh downloads each model file from: file name, then a URL.
+# Lines are tried top to bottom for each file. Add or replace URLs freely.
+MobileNetSSD_deploy.prototxt https://raw.githubusercontent.com/djmv/MobilNet_SSD_opencv/master/MobileNetSSD_deploy.prototxt
+MobileNetSSD_deploy.caffemodel https://raw.githubusercontent.com/djmv/MobilNet_SSD_opencv/master/MobileNetSSD_deploy.caffemodel
+MobileNetSSD_deploy.caffemodel https://raw.githubusercontent.com/chuanqi305/MobileNet-SSD/master/MobileNetSSD_deploy.caffemodel
